@@ -151,3 +151,40 @@
     display: inline-flex;
   }
 }
+
+/* Narrow screens: prevent Contact link clipping */
+@media (max-width: 540px) {
+  .site-header .nav-wrap {
+    padding: 0 12px;
+    gap: 8px;
+  }
+
+  .site-header .brand {
+    gap: 8px;
+    font-size: 15px;
+    min-width: 0;
+  }
+
+  .site-header .brand-mark {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    border-radius: 8px;
+  }
+
+  .site-header .nav-links {
+    gap: 2px;
+  }
+
+  .site-header .nav-links a {
+    height: 36px;
+    padding: 0 10px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 440px) {
+  .site-header .brand span {
+    display: none;
+  }
+}

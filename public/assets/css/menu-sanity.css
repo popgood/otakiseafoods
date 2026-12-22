@@ -30,30 +30,50 @@
 
 .otaki-cats-row {
   display: flex;
-  flex-wrap: nowrap;
-  gap: 0.4rem;
-  overflow-x: auto;
-  scrollbar-width: none;
-  -webkit-overflow-scrolling: touch;
-}
-
-.otaki-cats-row::-webkit-scrollbar {
-  display: none;
+  flex-wrap: wrap;
+  gap: 0.38rem;
 }
 
 .otaki-cats a {
   flex: 0 0 auto;
   white-space: nowrap;
-  padding: 0.36rem 0.82rem;
+  padding: 0.34rem 0.78rem;
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.45);
   background-color: rgba(255, 255, 255, 0.12);
   color: #ffffff;
   font-family: 'Rubik', sans-serif;
-  font-size: 0.87rem;
+  font-size: 0.85rem;
   font-weight: 500;
   text-decoration: none;
   transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+@media (max-width: 540px) {
+  .otaki-cats {
+    padding: 0.5rem 0 0.6rem;
+  }
+
+  .otaki-cats-row {
+    gap: 0.32rem;
+  }
+
+  .otaki-cats a {
+    padding: 0.28rem 0.66rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .otaki-cats-row {
+    flex-wrap: nowrap;
+    gap: 0.42rem;
+  }
+
+  .otaki-cats a {
+    padding: 0.36rem 0.82rem;
+    font-size: 0.87rem;
+  }
 }
 
 .otaki-cats a:hover,
