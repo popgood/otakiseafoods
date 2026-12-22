@@ -1,0 +1,11 @@
+Link to edit Otaki Seafoods menu & prices:
+https://otakiseafoods.sanity.studio/
+
+Project ID: if5bi3k8
+Dataset: production
+
+After editing menu items in Sanity Studio:
+- Live site fetches updates automatically from Sanity.
+- To update the pre-rendered SEO HTML + JSON-LD in public/menu.html:
+    cd /root/otakiseafoods
+    node scripts/sync-menu.mjs

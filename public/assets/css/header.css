@@ -1,0 +1,153 @@
+/* Shared site header — identical across index.html and menu.html using explicit px units
+ * so Bootstrap/Mobirise styles on menu.html can never alter font size or bar height.
+ */
+.site-header,
+.site-header *,
+.site-header *::before,
+.site-header *::after {
+  box-sizing: border-box;
+}
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  height: 76px;
+  min-height: 76px;
+  max-height: 76px;
+  margin: 0;
+  padding: 0;
+  background-color: rgba(15, 118, 153, 0.96);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: 'Rubik', system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+.site-header .nav-wrap {
+  width: 100%;
+  max-width: 1180px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .site-header .nav-wrap {
+    padding: 0 32px;
+  }
+}
+
+.site-header .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  color: #ffffff;
+  font-family: 'Rubik', system-ui, -apple-system, sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.site-header .brand:hover,
+.site-header .brand:focus {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.site-header .brand-mark {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border-radius: 10px;
+  object-fit: cover;
+  background-color: #0f7699;
+  border: 1px solid rgba(255, 248, 236, 0.25);
+  display: block;
+}
+
+.site-header nav {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.site-header .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-header .nav-links li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-header .nav-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  margin: 0;
+  padding: 0 15px;
+  border-radius: 999px;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: 'Rubik', system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.site-header .nav-links a:hover,
+.site-header .nav-links a[aria-current="page"] {
+  background-color: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.site-header .nav-links a:focus-visible,
+.site-header .brand:focus-visible {
+  outline: 3px solid #fff8ec;
+  outline-offset: 2px;
+}
+
+.site-header .nav-links a.nav-call {
+  display: none;
+  background-color: #ffffff;
+  color: #0a4e66;
+  font-weight: 600;
+  margin-left: 6px;
+}
+
+.site-header .nav-links a.nav-call:hover {
+  background-color: #e8f4f8;
+  color: #0a4e66;
+}
+
+@media (min-width: 720px) {
+  .site-header .nav-links a.nav-call {
+    display: inline-flex;
+  }
+}

@@ -63,3 +63,7 @@ node_modules/
 
 # dotenv environment variables file
 .env
+
+# Sanity Studio build artifacts
+studio-otaki/dist/
+studio-otaki/.sanity/

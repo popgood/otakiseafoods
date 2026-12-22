@@ -1,0 +1,62 @@
+{"_id": "menu-deepfried-battered-fish", "_type": "menuItem", "name": "Battered Fish", "price": 5.3, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-crumbed-fish", "_type": "menuItem", "name": "Crumbed Fish", "price": 5.8, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-potato-fritter", "_type": "menuItem", "name": "Potato Fritter", "price": 1.6, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-hot-dog", "_type": "menuItem", "name": "Hot Dog", "price": 4.6, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-kids-dog", "_type": "menuItem", "name": "Kid's Dog", "price": 2.6, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-meat-pattie", "_type": "menuItem", "name": "Meat Pattie", "price": 4.7, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-sausage", "_type": "menuItem", "name": "Sausage", "price": 4.6, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-battered-sausage", "_type": "menuItem", "name": "Battered Sausage", "price": 4.8, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-squid-ring", "_type": "menuItem", "name": "Squid Ring", "price": 1.2, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-chicken-nugget", "_type": "menuItem", "name": "Chicken Nugget", "price": 1.1, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-corn-nugget", "_type": "menuItem", "name": "Corn Nugget", "price": 0.9, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-spring-roll", "_type": "menuItem", "name": "Spring Roll", "price": 4.7, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-curry-roll", "_type": "menuItem", "name": "Curry Roll", "price": 4.7, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-steak-roll", "_type": "menuItem", "name": "Steak Roll", "price": 4.7, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-vege-roll", "_type": "menuItem", "name": "Vege Roll", "price": 4.7, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-lasagne-square", "_type": "menuItem", "name": "Lasagne Square", "price": 5.3, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-small-spring-roll", "_type": "menuItem", "name": "Small Spring Roll", "price": 0.9, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-fish-cake", "_type": "menuItem", "name": "Fish Cake", "price": 4.8, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-crab-stick", "_type": "menuItem", "name": "Crab Stick", "price": 2.8, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-corn-fritter", "_type": "menuItem", "name": "Corn Fritter", "price": 4.3, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-paua-fritter", "_type": "menuItem", "name": "Paua Fritter", "price": 13.0, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-mussel-fritter", "_type": "menuItem", "name": "Mussel Fritter", "price": 6.6, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-seafood-fritter", "_type": "menuItem", "name": "Seafood Fritter", "price": 6.6, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-pineapple-fritter", "_type": "menuItem", "name": "Pineapple Fritter", "price": 2.7, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-deepfried-wonton", "_type": "menuItem", "name": "Wonton", "price": 1.5, "category": "deepfried", "isAvailable": true}
+{"_id": "menu-shellfish-pacific-oyster", "_type": "menuItem", "name": "Pacific Oyster", "price": 3.3, "category": "shellfish", "isAvailable": true}
+{"_id": "menu-shellfish-scallop", "_type": "menuItem", "name": "Scallop", "price": 3.6, "category": "shellfish", "isAvailable": true}
+{"_id": "menu-shellfish-mussel", "_type": "menuItem", "name": "Mussel", "price": 2.0, "category": "shellfish", "isAvailable": true}
+{"_id": "menu-chips-one-scoop", "_type": "menuItem", "name": "One Scoop", "price": 5.3, "category": "chips", "isAvailable": true}
+{"_id": "menu-chips-small-scoop", "_type": "menuItem", "name": "Small Scoop", "price": 3.9, "category": "chips", "isAvailable": true}
+{"_id": "menu-chips-wedges", "_type": "menuItem", "name": "Wedges", "price": 6.9, "category": "chips", "isAvailable": true}
+{"_id": "menu-chips-kumara-chips", "_type": "menuItem", "name": "Kumara Chips", "price": 8.9, "category": "chips", "isAvailable": true}
+{"_id": "menu-chips-extra-sour-cream", "_type": "menuItem", "name": "Extra Sour Cream", "price": 2.5, "category": "chips", "isAvailable": true}
+{"_id": "menu-chips-extra-chilli-sauce", "_type": "menuItem", "name": "Extra Chilli Sauce", "price": 2.5, "category": "chips", "isAvailable": true}
+{"_id": "menu-desserts-plain-donut", "_type": "menuItem", "name": "Plain Donut", "price": 2.6, "category": "desserts", "isAvailable": true}
+{"_id": "menu-desserts-pineapple-fritter", "_type": "menuItem", "name": "Pineapple Fritter", "price": 2.7, "category": "desserts", "isAvailable": true}
+{"_id": "menu-desserts-moro-bar", "_type": "menuItem", "name": "Moro Bar", "price": 3.0, "category": "desserts", "isAvailable": true}
+{"_id": "menu-freshfish-large-tarakihi", "_type": "menuItem", "name": "Large Tarakihi", "price": 12.6, "category": "freshfish", "isAvailable": true}
+{"_id": "menu-freshfish-small-tarakihi", "_type": "menuItem", "name": "Small Tarakihi", "price": 8.5, "category": "freshfish", "isAvailable": true}
+{"_id": "menu-freshfish-large-bluecod", "_type": "menuItem", "name": "Large Bluecod", "price": 15.5, "category": "freshfish", "isAvailable": true}
+{"_id": "menu-dinners-tarakihi-fillet-dinner", "_type": "menuItem", "name": "Tarakihi Fillet Dinner", "price": 18.9, "category": "dinners", "isAvailable": true}
+{"_id": "menu-dinners-bluecod-fillet-dinner", "_type": "menuItem", "name": "Bluecod Fillet Dinner", "price": 21.9, "category": "dinners", "isAvailable": true}
+{"_id": "menu-dinners-7-scallop-dinner", "_type": "menuItem", "name": "7 Scallop Dinner", "price": 28.0, "category": "dinners", "isAvailable": true}
+{"_id": "menu-dinners-7-mussel-dinner", "_type": "menuItem", "name": "7 Mussel Dinner", "price": 19.0, "category": "dinners", "isAvailable": true}
+{"_id": "menu-burgers-beef", "_type": "menuItem", "name": "Beef", "price": 5.5, "category": "burgers", "isAvailable": true}
+{"_id": "menu-burgers-cheese", "_type": "menuItem", "name": "Cheese", "price": 6.5, "category": "burgers", "isAvailable": true}
+{"_id": "menu-burgers-egg", "_type": "menuItem", "name": "Egg", "price": 6.5, "category": "burgers", "isAvailable": true}
+{"_id": "menu-burgers-bacon", "_type": "menuItem", "name": "Bacon", "price": 6.5, "category": "burgers", "isAvailable": true}
+{"_id": "menu-burgers-chicken", "_type": "menuItem", "name": "Chicken", "price": 7.0, "category": "burgers", "isAvailable": true}
+{"_id": "menu-burgers-hawaiian", "_type": "menuItem", "name": "Hawaiian", "price": 7.5, "category": "burgers", "isAvailable": true}
+{"_id": "menu-burgers-bacon-and-egg", "_type": "menuItem", "name": "Bacon & Egg", "price": 6.5, "category": "burgers", "isAvailable": true}
+{"_id": "menu-burgers-works", "_type": "menuItem", "name": "Works", "price": 9.0, "category": "burgers", "isAvailable": true}
+{"_id": "menu-burgers-vegetarian", "_type": "menuItem", "name": "Vegetarian", "price": 8.0, "category": "burgers", "isAvailable": true}
+{"_id": "menu-burgers-scotch-steak", "_type": "menuItem", "name": "Scotch Steak", "price": 10.0, "category": "burgers", "isAvailable": true}
+{"_id": "menu-burgers-fish-in-a-bun", "_type": "menuItem", "name": "Fish in a bun", "price": 7.5, "category": "burgers", "isAvailable": true}
+{"_id": "menu-burgers-extra-cheese", "_type": "menuItem", "name": "Extra Cheese", "price": 2.0, "category": "burgers", "isAvailable": true}
+{"_id": "menu-burgers-extra-pineapple", "_type": "menuItem", "name": "Extra Pineapple", "price": 2.0, "category": "burgers", "isAvailable": true}
+{"_id": "menu-burgers-extra-bacon", "_type": "menuItem", "name": "Extra Bacon", "price": 2.5, "category": "burgers", "isAvailable": true}
+{"_id": "menu-burgers-extra-egg", "_type": "menuItem", "name": "Extra Egg", "price": 2.0, "category": "burgers", "isAvailable": true}
+{"_id": "menu-packs-pack-a", "_type": "menuItem", "name": "Pack A", "price": 35.2, "category": "packs", "isAvailable": true, "description": "3 Fish | 2 Hot Dogs or Sausages | 2 Potato fritters | 2 Scoops of chips"}
+{"_id": "menu-packs-pack-b", "_type": "menuItem", "name": "Pack B", "price": 46.5, "category": "packs", "isAvailable": true, "description": "4 Fish | 2 Hot Dogs or Sausages | 3 Potato fritters | 3 Scoops of chips"}
+{"_id": "menu-packs-pack-c", "_type": "menuItem", "name": "Pack C", "price": 62.6, "category": "packs", "isAvailable": true, "description": "6 Fish | 3 Hot Dogs or Sausages | 4 Potato fritters | 3 Scoops of chips"}

@@ -5,6 +5,18 @@
       "firebase.json",
       "**/.*",
       "**/node_modules/**"
+    ],
+    "redirects": [
+      {
+        "source": "/contact-us.html",
+        "destination": "/#contact",
+        "type": 301
+      },
+      {
+        "source": "/contact-us",
+        "destination": "/#contact",
+        "type": 301
+      }
     ]
   }
 }
