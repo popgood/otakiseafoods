@@ -521,6 +521,7 @@ img {
   border-radius: var(--radius-md);
   background-color: var(--surface);
   border: 1px solid var(--line);
+  scroll-margin-top: 96px;
 }
 
 .contact-form-panel h3 {

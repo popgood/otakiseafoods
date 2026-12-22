@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pacifico&family=Rubik:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="assets/css/header.css?v=1">
-  <link rel="stylesheet" href="assets/css/home.css?v=7">
+  <link rel="stylesheet" href="assets/css/home.css?v=8">
 </head>
 <body>
 
@@ -134,8 +134,8 @@
                 <span class="contact-note">Phone orders are welcome.</span>
               </div>
               <div class="contact-item">
-                <strong>Email</strong>
-                <a href="mailto:otakiseafoods@gmail.com">otakiseafoods@gmail.com</a>
+                <strong>Message</strong>
+                <span>Use the <a href="#contact-form-panel">contact form</a> below.</span>
               </div>
             </div>
           </div>
@@ -150,29 +150,28 @@
           </div>
         </div>
 
-        <div class="contact-form-panel" data-form-type="formoid">
+        <div class="contact-form-panel" id="contact-form-panel">
           <h3>Send us a message</h3>
           <p class="contact-form-sub">We appreciate your feedback. Drop us a message below and we'll get back to you as soon as possible.</p>
-          <form action="https://mobirise.com/" method="POST" class="mbr-form form-with-styler" data-form-title="Mobirise Form">
-            <input type="hidden" name="email" data-form-email="true" value="6Fqjzkx6teBtuGiFSzlAMNScVvAMCI5qx84ndcR5eY57Tmosto3b+cPDwz6kzROA6s9UTNOeag5KmplLcMCrczdKe/36ExUJVWdIbMcJUCtarnFKhir1+7SZCSysZ/65">
-            <div hidden data-form-alert class="form-alert form-alert-success">Thanks for filling out the form!</div>
-            <div hidden data-form-alert-danger class="form-alert form-alert-danger"></div>
+          <form id="contact-form" data-key="1392e0bb-73c9-40b4-be37-6cb31b1ab238">
+            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" hidden>
+            <div id="form-msg" class="form-alert" role="status" aria-live="polite" hidden></div>
             <div class="form-grid">
-              <div class="form-field" data-for="name">
-                <label for="name-form1-m">Name</label>
-                <input type="text" name="name" data-form-field="Name" required id="name-form1-m">
+              <div class="form-field">
+                <label for="cf-name">Name</label>
+                <input type="text" name="name" required id="cf-name" autocomplete="name">
               </div>
-              <div class="form-field" data-for="email">
-                <label for="email-form1-m">Email</label>
-                <input type="email" name="email" data-form-field="Email" required id="email-form1-m">
+              <div class="form-field">
+                <label for="cf-email">Email</label>
+                <input type="email" name="email" required id="cf-email" autocomplete="email">
               </div>
-              <div class="form-field" data-for="phone">
-                <label for="phone-form1-m">Phone</label>
-                <input type="tel" name="phone" data-form-field="Phone" id="phone-form1-m">
+              <div class="form-field">
+                <label for="cf-phone">Phone</label>
+                <input type="tel" name="phone" id="cf-phone" autocomplete="tel">
               </div>
-              <div class="form-field form-field-full" data-for="message">
-                <label for="message-form1-m">Message</label>
-                <textarea name="message" data-form-field="Message" id="message-form1-m"></textarea>
+              <div class="form-field form-field-full">
+                <label for="cf-message">Message</label>
+                <textarea name="message" required id="cf-message"></textarea>
               </div>
               <div class="form-field-full form-actions">
                 <button type="submit" class="btn btn-teal">Send Message</button>
@@ -196,8 +195,6 @@
     </div>
   </footer>
 
-  <script src="assets/web/assets/jquery/jquery.min.js" defer></script>
-  <script src="assets/formoid/formoid.min.js" defer></script>
-  <script src="assets/js/home.js?v=3" defer></script>
+  <script src="assets/js/home.js?v=4" defer></script>
 </body>
 </html>

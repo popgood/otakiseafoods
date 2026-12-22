@@ -2,6 +2,7 @@
  * - Live NZ open/closed status (Pacific/Auckland)
  * - 3D mouse-tilt + scroll parallax on the hero visual
  * - Gentle scroll reveal for sections
+ * - Web3Forms contact form submission
  */
 (function () {
   var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -148,5 +149,59 @@
       });
     }, { threshold: 0.12 });
     nodes.forEach(function (node) { io.observe(node); });
+  })();
+
+  /* 4. Contact form: Web3Forms endpoint */
+  (function initContactForm() {
+    var form = document.getElementById('contact-form');
+    if (!form) return;
+    var msg = document.getElementById('form-msg');
+    var btn = form.querySelector('button[type="submit"]');
+
+    function show(ok, text) {
+      if (!msg) return;
+      msg.hidden = false;
+      msg.className = 'form-alert ' + (ok ? 'form-alert-success' : 'form-alert-danger');
+      msg.textContent = text;
+    }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (msg) msg.hidden = true;
+      if (btn) btn.disabled = true;
+
+      var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 12000) : null;
+
+      var payload = {
+        access_key: form.dataset.key,
+        subject: 'Otaki Seafoods website enquiry',
+        from_name: 'Otaki Seafoods Website',
+        replyto: form.elements.email.value,
+        name: form.elements.name.value,
+        phone: form.elements.phone.value,
+        email: form.elements.email.value,
+        message: form.elements.message.value,
+        botcheck: form.elements.botcheck ? form.elements.botcheck.checked : false
+      };
+
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        signal: ctrl ? ctrl.signal : undefined,
+        body: JSON.stringify(payload)
+      }).then(function (r) {
+        return r.json().then(function (j) { return { ok: r.ok, data: j }; });
+      }).then(function (res) {
+        if (!res.ok || !res.data.success) throw new Error((res.data && res.data.message) || 'failed');
+        form.reset();
+        show(true, "Thanks, we've got your message and will get back to you soon.");
+      }).catch(function () {
+        show(false, "Your message didn't send. Check your connection and try again, or call 06-3640984.");
+      }).then(function () {
+        if (timer) clearTimeout(timer);
+        if (btn) btn.disabled = false;
+      });
+    });
   })();
 })();
