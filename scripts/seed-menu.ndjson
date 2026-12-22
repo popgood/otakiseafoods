@@ -2,7 +2,6 @@
 {"_id": "menu-deepfried-crumbed-fish", "_type": "menuItem", "name": "Crumbed Fish", "price": 6.0, "category": "deepfried", "isAvailable": true}
 {"_id": "menu-deepfried-potato-fritter", "_type": "menuItem", "name": "Potato Fritter", "price": 1.6, "category": "deepfried", "isAvailable": true}
 {"_id": "menu-deepfried-hot-dog", "_type": "menuItem", "name": "Hot Dog", "price": 4.6, "category": "deepfried", "isAvailable": true}
-{"_id": "menu-deepfried-kids-dog", "_type": "menuItem", "name": "Kid's Dog", "price": 2.6, "category": "deepfried", "isAvailable": true}
 {"_id": "menu-deepfried-meat-pattie", "_type": "menuItem", "name": "Meat Pattie", "price": 4.7, "category": "deepfried", "isAvailable": true}
 {"_id": "menu-deepfried-sausage", "_type": "menuItem", "name": "Sausage", "price": 4.6, "category": "deepfried", "isAvailable": true}
 {"_id": "menu-deepfried-battered-sausage", "_type": "menuItem", "name": "Battered Sausage", "price": 4.8, "category": "deepfried", "isAvailable": true}
