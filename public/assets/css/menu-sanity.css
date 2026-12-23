@@ -112,7 +112,7 @@
 /* Override Mobirise's default section { background-color: #eeeeee } */
 section.otaki-cat {
   background-color: #ffffff;
-  margin-top: 2.75rem;
+  margin-top: 2rem;
   padding: 0;
   scroll-margin-top: calc(var(--otaki-nav-h) + var(--otaki-cats-h) + 18px);
 }
@@ -121,15 +121,18 @@ section.otaki-cat:first-child {
   margin-top: 0;
 }
 
-.otaki-cat-title {
-  margin: 0 0 0.35rem;
+.otaki-cat .otaki-cat-title {
+  margin: 0 0 0.25rem;
   color: #232323;
-  font-weight: 500;
+  font-size: 1.5rem !important;
+  font-weight: 600;
+  line-height: 1.25 !important;
 }
 
 .otaki-cat-subtitle {
-  margin: 0 0 1rem;
+  margin: 0 0 0.6rem;
   color: #767676;
+  font-size: 0.92rem;
 }
 
 .otaki-items {
